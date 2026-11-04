@@ -1,12 +1,10 @@
-## 사용자와 세상을 잇는 백엔드 개발자, 김회윤입니다!
+## 김회윤 | Backend Engineer
+사용자 문제를 수치로 정의하고, 이를 효율적인 아키텍처 설계와 최적화로 해결합니다. \
+근거 있는 선택과 꼼꼼한 문서화를 통해 프로젝트를 주도적으로 진행합니다. 
 
+<br>
 <a href="https://velog.io/@kimhoeyun/posts"><img src="https://img.shields.io/badge/Tech%20Blog-velog-11B57D?style=for-the-badge&logo=velog&logoColor=white"/></a>
 <a href="mailto:nuyeohmeek@naver.com"><img src="https://img.shields.io/badge/Mail-nuyeohmeek%40naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white"/></a>
-
-<div align="center">
-
-
-<br/>
 
 ---
 
@@ -16,6 +14,7 @@
 **Backend**
 <br>
 <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring Boot-6DB33F?style=for-the-badge&logo=SpringBoot&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring Data JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
@@ -34,6 +33,11 @@
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 
+**Monitoring**
+<br>
+<img src="https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white">
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white">
+
 **Git**
 <br>
 <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
@@ -41,9 +45,29 @@
 
 ----
 
-<div align=left><h3>🪪 LISCENSE</h3></div>
-SQLD (SQL 개발자) | 2025.12
+<div align=left><h3>🪪 Certificates</h3></div>
+
+- **SQLD (SQL 개발자)** | 2025.12
+
 </div>
+
+
+<div align=left><h3>🏢 Activities</h3></div>
+
+- [멋쟁이사자처럼 수원대학교](https://usw-likelion.kr) | 14th 아기사자 | 2026.03 ~ Current
+- [SOPT](https://www.sopt.org/) | 38th Server 수료 | 2026.03 ~ 2026.07
+
+</div>
+
+
+<div align=left><h3>🏆 Awards</h3></div>
+
+- **2026** | 멋쟁이사자처럼 제14회 중앙 해커톤 우수상<br>
+- **2026** | 멋쟁이사자처럼 제14회 중앙 해커톤 SJF Track 1위상<br>
+- **2026** | AI-SW Developers 공모전 4기 최우수상
+
+</div>
+
 
 ---
 
