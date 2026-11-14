@@ -6,6 +6,31 @@
 <a href="https://velog.io/@kimhoeyun/posts"><img src="https://img.shields.io/badge/Tech%20Blog-velog-11B57D?style=for-the-badge&logo=velog&logoColor=white"/></a>
 <a href="mailto:nuyeohmeek@naver.com"><img src="https://img.shields.io/badge/Mail-nuyeohmeek%40naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white"/></a>
 
+----
+
+<div align=left><h3>🪪 Certificates</h3></div>
+
+- **SQLD (SQL 개발자)** | 2025.12
+
+</div>
+
+
+<div align=left><h3>🏢 Activities</h3></div>
+
+- [멋쟁이사자처럼 수원대학교](https://usw-likelion.kr) | 14th 아기사자 | 2026.03 ~ Current
+- [SOPT](https://www.sopt.org/) | 38th Server 수료 | 2026.03 ~ 2026.07
+
+</div>
+
+
+<div align=left><h3>🏆 Awards</h3></div>
+
+- **2026** | 멋쟁이사자처럼 제14회 중앙 해커톤 우수상<br>
+- **2026** | 멋쟁이사자처럼 제14회 중앙 해커톤 SJF Track 1위상<br>
+- **2026** | AI-SW Developers 공모전 4기 최우수상
+
+</div>
+
 ---
 
 <div align=left><h3>🛠️ TECH STACKS</h3></div>
@@ -42,32 +67,6 @@
 <br>
 <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
 <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">
-
-----
-
-<div align=left><h3>🪪 Certificates</h3></div>
-
-- **SQLD (SQL 개발자)** | 2025.12
-
-</div>
-
-
-<div align=left><h3>🏢 Activities</h3></div>
-
-- [멋쟁이사자처럼 수원대학교](https://usw-likelion.kr) | 14th 아기사자 | 2026.03 ~ Current
-- [SOPT](https://www.sopt.org/) | 38th Server 수료 | 2026.03 ~ 2026.07
-
-</div>
-
-
-<div align=left><h3>🏆 Awards</h3></div>
-
-- **2026** | 멋쟁이사자처럼 제14회 중앙 해커톤 우수상<br>
-- **2026** | 멋쟁이사자처럼 제14회 중앙 해커톤 SJF Track 1위상<br>
-- **2026** | AI-SW Developers 공모전 4기 최우수상
-
-</div>
-
 
 ---
 
