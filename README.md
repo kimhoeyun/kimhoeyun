@@ -17,7 +17,7 @@
 
 <div align=left><h3>🏢 Activities</h3></div>
 
-- [멋쟁이사자처럼 수원대학교](https://usw-likelion.kr) | 14th 아기사자 | 2026.03 ~ Current
+- [멋쟁이사자처럼 수원대학교](https://usw-likelion.kr) | 14th Backend 수료 | 2026.03 ~ 2026.11
 - [SOPT](https://www.sopt.org/) | 38th Server 수료 | 2026.03 ~ 2026.07
 
 </div>
