@@ -17,6 +17,7 @@
 
 <div align=left><h3>🏢 Activities</h3></div>
 
+- [한국소프트웨어종합학술대회](https://www.kiise.or.kr/academy/main/main.fa) | 비동기 MSA 환경에서 필드별 개인 정보 추적을 이용한 정책 위반 탐지 시스템 연구 | 2026.10 ~ 2026.12
 - [멋쟁이사자처럼 수원대학교](https://usw-likelion.kr) | 14th Backend 수료 | 2026.03 ~ 2026.11
 - [SOPT](https://www.sopt.org/) | 38th Server 수료 | 2026.03 ~ 2026.07
 
